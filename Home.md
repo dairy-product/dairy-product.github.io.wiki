@@ -12,7 +12,7 @@ this is the wiki i guess
 
 
 
-insert random text 
+
 
 
 
@@ -40,7 +40,6 @@ insert random text
 
 
 
-you should probably spend your time on something else
 
 
 
